@@ -103,8 +103,20 @@ Optional, if you need to re-edit an already finalized map:
 
 - /deathrun
 - /deathrun help
+- /deathrun join <map>
+- /deathrun join lobby
 - /deathrun maps
 - /deathrun leave
+
+For hub plugins (DeluxeHub, etc.) you can use placeholder-friendly forced join:
+
+- /deathrun join <map> <player>
+
+Example:
+
+```text
+/deathrun join map1 %player%
+```
 
 ## Admin Setup Commands
 
