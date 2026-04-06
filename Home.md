@@ -16,5 +16,17 @@
 /deathrun setup addcheckpoint
 /deathrun setup save
 ```
+### Sign queue examples
+
+DeathRun uses sign-based queueing for lobby/map join flow.
+
+|                                                  Join specific map                                                   |                                                       Autojoin                                                        |                                                   Leave queue                                                   |
+| :------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------: |
+| ![Join map sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signJoinMap.png) | ![Autojoin sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/SignAutojoin.png) | ![Leave sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signLeave.png) |
+
+General sign format reference:
+
+![Sign format example](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signExample.png)
+
 
 See [Commands and permissions](Commands-and-permissions) for full command syntax.
