@@ -5,12 +5,6 @@
 - [Basic Permissions](#basic-permissions)
 - [Setup Flow Diagram](#setup-flow-diagram)
 
-### Commands and permissions
-
-```c#
-[required argument] (optional argument)
-```
-
 #### Player Commands
 
 |     Command     |           Permissions            | Description                                          |
