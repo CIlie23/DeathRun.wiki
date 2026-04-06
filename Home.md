@@ -20,9 +20,10 @@
 
 DeathRun uses sign-based queueing for lobby/map join flow.
 
-|                                                  Join specific map                                                   |                                                       Autojoin                                                        |                                                   Leave queue                                                   |
-| :------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------: |
-| ![Join map sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signJoinMap.png) | ![Autojoin sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/SignAutojoin.png) | ![Leave sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signLeave.png) |
+|                                                      Join specific map                                                       |                                                       Autojoin                                                        |                                                         Leave queue                                                          |
+| :--------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------: |
+|     ![Join map sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signJoinMap.png)     | ![Autojoin sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/SignAutojoin.png) |       ![Leave sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signLeave.png)        |
+| ![Join map output](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signJoinMapOutput.png) |                                             ![Leave sign output](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/SignAutojoinExample.png)                                              | ![Leave sign output](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signLeaveOutptu.png) |
 
 General sign format reference:
 
