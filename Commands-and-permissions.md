@@ -30,6 +30,8 @@
 |        /deathrun setup addteleport         | mrstudios.command.deathrun.setup | Adds teleport pad from looked-at block to player location |       Player       |
 |  /deathrun setup addtrap [type] (...args)  | mrstudios.command.deathrun.setup |            Adds trap bound to looked-at button            |       Player       |
 |            /deathrun setup save            | mrstudios.command.deathrun.setup |     Disables setup mode and creates world backup zip      |       Player       |
+|            /deathrun setup maps list            | mrstudios.command.deathrun.setup |     Shows a list of all the available maps      |       Player       |
+|            /deathrun setup maps check           | mrstudios.command.deathrun.setup |     Checks the health of a map      |       Player       |
 
 ### Basic Permissions
 
