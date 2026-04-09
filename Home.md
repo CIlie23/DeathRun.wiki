@@ -1,5 +1,7 @@
-# DeathRun unofficial wiki
+# Welcome to the **unofficial** DeathRun wiki!
 ![Header](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/header.png) 
+
+Here you will learn about all the required commands to setup a functioning deathrun minigame!
 
 - ## Table of Contents
   * [Headers](#headers)
@@ -8,47 +10,46 @@
   * [Sign queue examples](#sign-queue-examples)
 
 ## Quick setup checklist
+**/dr help** - shows all the available commands in the plugin
 
-**/deathrun help <page>** - shows all the available commands in the plugin
+**/dr edit create <name>** - sets the name of the arena
 
-**/deathrun setup setname <name>** - sets the name of the arena
+**/dr setlobby**- sets the waiting lobby for the arena
 
-**/deathrun setup setwaitinglobby** - sets the waiting lobby for the arena
+**/dr addspawn RUNNER** - sets the spawn for the RUNNERS
 
-**/deathrun setup addspawn RUNNER** - sets the spawn for the RUNNERS
+**/dr addspawn DEATH** - sets the spawn for the ones that died
 
-**/deathrun setup addspawn DEATH** - sets the spawn for the ones that died
+**/dr setbarrier**- creates the barrier that drops when the run starts
 
-**/deathrun setup setstartbarrier**- creates the barrier that drops when the run starts
+**/dr cp add**- creates a checkpoint for the RUNNER
 
-**/deathrun setup addcheckpoint** - creates a checkpoint for the RUNNER
+**/dr cp setfinish <id>** - selects a checkpoint as the FINISH checkpoint
 
-**/deathrun setup checkpoint setfinish <id>** - selects a checkpoint as the FINISH checkpoint
+**/dr map backup <id>**- creates a backup for the map, this is required in case it breaks
 
-**/deathrun setup maps backup <id>** - creates a backup for the map, this is required in case it breaks
+**/dr map autofix <id>** - fixes any errors or missing setups, recommended to run before saving
 
-**/deathrun setup maps autofix <id>** - fixes any errors or missing setups, recommended to run before saving
+**/dr save** - saves all the changes
 
-**/deathrun setup save** - saves all the changes
+**/dr map list** - shows all the available maps, if you see 'setup-disabled' then you're good to go!
 
-**/deathrun reload** - run this to make sure that the plugin reloaded and all changes are applied
+**/dr join <map name>** - run this to join a map queue
 
-**/deathrun setup maps list** - shows all the available maps, if you see 'setup-disabled' then you're good to go!
+**/dr start** - starts the run early without waiting for the lobby to get full
 
-**/deathrun join <map name>** - run this to join a map queue
-
-**/deathrun start** - starts the run
 
 ## Edit the map
-**/deathrun setup use <map ip>** - selects the map for editing
 
-**/deathrun setup checkpoint list** - lists the available checkpoints
+**/dr map edit <map id>** - selects the map for editing
 
-**/deathrun setup checkpoint tp <id>** - teleports you to a specific checkpoint
+**/dr cp list** - lists the available checkpoints
 
-**/deathrun setup checkpoint setorder <id> <position>** - changes the order of checkpoints
+**/dr cp tp <id>** - teleports you to a specific checkpoint
 
-**/deathrun setup checkpoint move <id>**
+**/dr cp setorder <id> <position>** - changes the order of checkpoints
+
+**/dr cp move <id>**- moves a checkpoint to your current location
 
 ## Sign queue examples
 
