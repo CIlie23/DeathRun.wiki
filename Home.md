@@ -9,60 +9,32 @@ Here you will learn about all the required commands to setup a functioning death
   * [Edit the map](#edit-the-map)
   * [Sign queue examples](#sign-queue-examples)
 
-## Quick setup checklist
-**/dr help** - shows all the available commands in the plugin
+## Installation:
+Installing and getting started with the plugin is pretty easy:
+1. Download the Deathrun plugin from [here]
+2. Download WorldEdit plugin from [here]
+3. Download NoteblockAPI from [here]
+4. Download PlaceholderAPI from [here]
+5. Download MultiverseCore from [here] _(Optional, but recommended)_
 
-**/dr edit create <name>** - sets the name of the arena
+After Installing the required plugins, a folder named 'Deathrun' should appear with the following structure:
 
-**/dr setlobby**- sets the waiting lobby for the arena
+```
+Deathrun/
+├── backup                ← Map backups are stored here
+├── songs                 ← Background music is stored here
+├── config.yml            ← Arena configuration for the plugin
+├── language.yml          ← Message configuration file for the plugin
+├── map.yml               ← Saved map data
+├── player-stats.yml      ← Player data (wins, loses)
+└── signs.yml             ← List of joinable signs
+```
+> [!TIP]
+> This plugin supports custom maps that show game stats at the end of a run! By default, the files for the map won't generate, they will have to be added manually by YOU!! Download minimap example from [here] and then simply drag and drom them in the Deathrun plugin folder
 
-**/dr addspawn RUNNER** - sets the spawn for the RUNNERS
+If you followed the guide correctly, your server should now be running the plugin! Test to see if it's installed by typing /pl or /dr help
 
-**/dr addspawn DEATH** - sets the spawn for the ones that died
-
-**/dr setbarrier**- creates the barrier that drops when the run starts
-
-**/dr cp add**- creates a checkpoint for the RUNNER
-
-**/dr cp setfinish <id>** - selects a checkpoint as the FINISH checkpoint
-
-**/dr map backup <id>**- creates a backup for the map, this is required in case it breaks
-
-**/dr map autofix <id>** - fixes any errors or missing setups, recommended to run before saving
-
-**/dr save** - saves all the changes
-
-**/dr map list** - shows all the available maps, if you see 'setup-disabled' then you're good to go!
-
-**/dr join <map name>** - run this to join a map queue
-
-**/dr start** - starts the run early without waiting for the lobby to get full
-
-
-## Edit the map
-
-**/dr map edit <map id>** - selects the map for editing
-
-**/dr cp list** - lists the available checkpoints
-
-**/dr cp tp <id>** - teleports you to a specific checkpoint
-
-**/dr cp setorder <id> <position>** - changes the order of checkpoints
-
-**/dr cp move <id>**- moves a checkpoint to your current location
-
-## Sign queue examples
-
-DeathRun uses sign-based queueing for lobby/map join flow.
-
-|                                                      Join specific map                                                       |                                                       Autojoin                                                        |                                                         Leave queue                                                          |
-| :--------------------------------------------------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------------------------------------------: | :--------------------------------------------------------------------------------------------------------------------------: |
-|     ![Join map sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signJoinMap.png)     | ![Autojoin sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/SignAutojoin.png) |       ![Leave sign](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signLeave.png)        |
-| ![Join map output](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signJoinMapOutput.png) |                                             ![Leave sign output](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/SignAutojoinExample.png)                                              | ![Leave sign output](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signLeaveOutput.png) |
-
-General sign format reference:
-
-![Sign format example](https://raw.githubusercontent.com/CIlie23/DeathRun/ver/latest/.github/assets/image/signExample.png)
-
-
-See [Commands and permissions](Commands-and-permissions) for full command syntax.
+## Where to now?
+[Commands and permissions](https://github.com/CIlie23/DeathRun/wiki/Commands-and-permissions)
+[PAPI Placeholders](https://github.com/CIlie23/DeathRun/wiki/PAPI-Placeholders)
+[FAQ](https://github.com/CIlie23/DeathRun/wiki/Frequently-Asked-Questions)
