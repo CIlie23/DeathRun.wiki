@@ -30,7 +30,7 @@ Deathrun/
 └── signs.yml             ← List of joinable signs
 ```
 > [!TIP]
-> This plugin supports custom maps that show game stats at the end of a run! By default, the files for the map won't generate, they will have to be added manually by YOU!! Download minimap example from [here] and then simply drag and drom them in the Deathrun plugin folder
+> This plugin supports custom maps that show game stats at the end of a run! By default, the files for the map won't generate, they will have to be added manually by YOU!! Download minimap win example from [here](https://github.com/CIlie23/DeathRun/blob/ver/latest/.github/assets/image/parchment_win.png) and minimap lose example from [here](https://github.com/CIlie23/DeathRun/blob/ver/latest/.github/assets/image/parchment_lose.png) and then simply drag and drom them in the Deathrun plugin folder
 
 If you followed the guide correctly, your server should now be running the plugin! Test to see if it's installed by typing /pl or /dr help
 
