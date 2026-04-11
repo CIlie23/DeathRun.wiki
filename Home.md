@@ -11,7 +11,7 @@ Here you will learn about all the required commands to setup a functioning death
 
 ## Installation:
 Installing and getting started with the plugin is pretty easy:
-1. Download the Deathrun plugin from [here]
+1. Download the Deathrun plugin from [here](https://github.com/CIlie23/DeathRun/releases)
 2. Download WorldEdit plugin from [here](https://modrinth.com/plugin/worldedit)
 3. Download NoteblockAPI from [here](https://www.spigotmc.org/resources/noteblockapi.19287/)
 4. Download PlaceholderAPI from [here](https://www.spigotmc.org/resources/placeholderapi.6245/)
