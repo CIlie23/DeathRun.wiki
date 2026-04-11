@@ -3,7 +3,7 @@ Here you will learn how to quickly setup a map and get started with the plugin!
 
 ### Table of contents:
    * [Quick setup checklist](#quick-setup-checklist)
-      + [Create the map](#create-the-map)
+      + [Create The Map](#create-the-map)
       + [Edit the map](#edit-the-map)
    * [Sign queue examples](#sign-queue-examples)
 
@@ -38,14 +38,14 @@ Select your barrier with WoldEdit and then type:
 ```
 /dr setbarrier - creates the barrier that drops when the run starts
 ```
-If you don't know how to do it, check out the Setting up a Barrier page.
+If you don't know how to do it, check out the [Checkpoints and Barriers Setup](https://github.com/CIlie23/DeathRun/wiki/Checkpoints-and-Barriers-Setup) page.
 
 7. Create a checkpoint for the RUNNER:
 Select your barrier with WoldEdit and then type:
 ```
 /dr cp add - creates a checkpoint for the RUNNER
 ```
-If you don't know how to do it, check out the Checkpoints 101 page.
+If you don't know how to do it, check out the [Checkpoints and Barriers Setup](https://github.com/CIlie23/DeathRun/wiki/Checkpoints-and-Barriers-Setup) page.
 
 8. Select the finish line:
 ```
