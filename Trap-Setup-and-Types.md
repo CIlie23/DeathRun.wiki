@@ -13,8 +13,7 @@ On this page you will learn about the **5 traps**, yea you heard it, there are *
    * [TNT Trap Example](#tnt-trap-example)
 
 > [!IMPORTANT]
-> Also please install **WorldEdit** if you haven't! It is required for ALL THE TRAPS in this plugin!
-
+> Make sure you have installed **WorldEdit** if you haven't! It is required for **ALL THE TRAPS** in this plugin!
 
 > [!WARNING]
 >Also all the `/dr trap add` commands **HAVE to be typed while looking at a button, otherwise, it won't work!**
