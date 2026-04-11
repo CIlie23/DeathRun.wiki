@@ -35,6 +35,14 @@ Deathrun/
 If you followed the guide correctly, your server should now be running the plugin! Test to see if it's installed by typing /pl or /dr help
 
 ## Where to now?
-[Commands and permissions](https://github.com/CIlie23/DeathRun/wiki/Commands-and-permissions)
-[PAPI Placeholders](https://github.com/CIlie23/DeathRun/wiki/PAPI-Placeholders)
-[FAQ](https://github.com/CIlie23/DeathRun/wiki/Frequently-Asked-Questions)
+[Quick setup]() - A quick map setup guide to help you get started
+
+[Traps 101]() - A showcase and explanation of how the traps work
+
+[Special blocks]() - A showcase and explanation of how the special blocks work
+
+[Commands and permissions](https://github.com/CIlie23/DeathRun/wiki/Commands-and-permissions) - A list of all the commands and permissions available
+
+[PAPI Placeholders](https://github.com/CIlie23/DeathRun/wiki/PAPI-Placeholders) - A list of the available PAPI placeholders
+
+[FAQ](https://github.com/CIlie23/DeathRun/wiki/Frequently-Asked-Questions) - Check out the frequently asked questions
