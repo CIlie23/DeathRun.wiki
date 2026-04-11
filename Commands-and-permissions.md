@@ -1,10 +1,10 @@
 ## Table of contents
-
-  - [General Commands](https://www.google.com/search?q=%23general-commands)
-  - [Map Management](https://www.google.com/search?q=%23map-management)
-  - [Checkpoint Management](https://www.google.com/search?q=%23checkpoint-management)
-  - [Trap Management](https://www.google.com/search?q=%23trap-management)
-  - [Setup & Edit Helpers](https://www.google.com/search?q=%23setup--edit-helpers)
+  - [General Commands](#general-commands)
+  - [Map Management](#map-management)
+  - [Checkpoint Management](#checkpoint-management)
+  - [Trap Management](#trap-management)
+  - [Setup & Edit Helpers](#setup-edit-helpers)
+  - [Detailed Permissions Reference](#detailed-permissions-reference)
 
 > [\!NOTE]
 > `/deathrun` is registered as an alias for `/dr`.
@@ -85,3 +85,18 @@
 | `/dr addteleport` | Adds a teleportation pad.
 | `/dr save` | Saves all changes and exits setup/edit mode.
 | `/dr cancel` | Cancels current changes and exits setup/edit mode.
+
+#### Detailed Permissions Reference
+
+| Permission | Description | Default |
+| :--- | :--- | :---: |
+| `mrstudios.command.deathrun` | Allows access to the main `/dr` help command. | true |
+| `mrstudios.command.deathrun.join` | Allows the player to join a map or the lobby. | true |
+| `mrstudios.command.deathrun.join.others` | Allows forcing other players to join a map. | op |
+| `mrstudios.command.deathrun.start` | Allows starting a game manually. | op |
+| `mrstudios.command.deathrun.stop` | Allows stopping an active game. | op |
+| `mrstudios.command.deathrun.reload` | Allows reloading the plugin configuration. | op |
+| `mrstudios.command.deathrun.leave` | Allows using `/dr leave` to return to the lobby. | true |
+| `mrstudios.command.deathrun.setup` | Grants access to all setup, map, checkpoint, and trap management commands. | op |
+
+---
