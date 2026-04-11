@@ -12,10 +12,10 @@ Here you will learn about all the required commands to setup a functioning death
 ## Installation:
 Installing and getting started with the plugin is pretty easy:
 1. Download the Deathrun plugin from [here]
-2. Download WorldEdit plugin from [here]
-3. Download NoteblockAPI from [here]
-4. Download PlaceholderAPI from [here]
-5. Download MultiverseCore from [here] _(Optional, but recommended)_
+2. Download WorldEdit plugin from [here](https://modrinth.com/plugin/worldedit)
+3. Download NoteblockAPI from [here](https://www.spigotmc.org/resources/noteblockapi.19287/)
+4. Download PlaceholderAPI from [here](https://www.spigotmc.org/resources/placeholderapi.6245/)
+5. Download MultiverseCore from [here](https://modrinth.com/plugin/multiverse-core) _(Optional, but recommended)_
 
 After Installing the required plugins, a folder named 'Deathrun' should appear with the following structure:
 
@@ -35,11 +35,11 @@ Deathrun/
 If you followed the guide correctly, your server should now be running the plugin! Test to see if it's installed by typing /pl or /dr help
 
 ## Where to now?
-[Quick setup]() - A quick map setup guide to help you get started
+[Quick setup](https://github.com/CIlie23/DeathRun/wiki/Quick-Setup) - A quick map setup guide to help you get started
 
-[Traps 101]() - A showcase and explanation of how the traps work
+[Trap Setup and Types](https://github.com/CIlie23/DeathRun/wiki/Trap-Setup-and-Types) - A showcase and explanation of how the traps work
 
-[Special blocks]() - A showcase and explanation of how the special blocks work
+[Special Blocks](https://github.com/CIlie23/DeathRun/wiki/Special-Blocks) - A showcase and explanation of how the special blocks work
 
 [Commands and permissions](https://github.com/CIlie23/DeathRun/wiki/Commands-and-permissions) - A list of all the commands and permissions available
 
