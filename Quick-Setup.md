@@ -92,26 +92,7 @@ No commands needed, just place an Emerald block for Jump boost or a Redstone Blo
 ```
 /dr map edit <map id> - selects the map for editing
 ```
-2. View available checkpoints:
-```
-/dr cp list - lists the available checkpoints
-```
-3. Teleport to a checkpoint:
-```
-/dr cp tp <id> - teleports you to a specific checkpoint, alternatively you can click [TELEPORT]
-```
-4. Change the checkpoint order:
-```
-/dr cp setorder <id> <position> - changes the order of checkpoints
-```
-5. Move a checkpoint to your current location:
-```
-/dr cp move <id> - moves a checkpoint to your current location
-```
-6. Delete a checkpoint:
-```
-/dr cp delete <id> - deletes a specific checkpoint, alternatively you can click [DELETE]
-```
+
 ## Sign queue examples
 
 DeathRun uses sign-based queueing for lobby/map join flow.
