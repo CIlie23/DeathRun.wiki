@@ -44,6 +44,8 @@ If you followed the guide correctly, your server should now be running the plugi
 
 [Special Blocks](https://github.com/CIlie23/DeathRun/wiki/Special-Blocks) - A showcase and explanation of how the special blocks work
 
+[Checkpoints & Barrier Setup](https://github.com/CIlie23/DeathRun/wiki/Checkpoints-and-Barriers-Setup) - A quick setup guide for checkpoint and uh.. the barrier at the start...
+
 [Commands and permissions](https://github.com/CIlie23/DeathRun/wiki/Commands-and-permissions) - A list of all the commands and permissions available
 
 [PAPI Placeholders](https://github.com/CIlie23/DeathRun/wiki/PlaceholderAPI) - A list of the available PAPI placeholders
