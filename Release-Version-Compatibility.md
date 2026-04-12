@@ -8,7 +8,7 @@
 
 | Plugin Release  | Java | Server Software | Minecraft Version | API Version | WorldEdit |
 | :-------------- | :--- | :-------------- | :---------------- | :---------- | :-------- |
-| 1.3.3-PATCHED-3 | 21   | Paper / Spigot  | 1.16+             | 1.21        | 7.2.9+    |
+| 1.4.1 | 21   | Paper / Spigot  | 1.16+             | 1.21        | 7.2.9+    |
 
 ## Notes
 
