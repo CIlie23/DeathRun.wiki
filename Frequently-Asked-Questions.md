@@ -4,8 +4,6 @@
 - [Supported Versions of DeathRun](#supported-versions-of-deathrun)
 - [Why Setup Commands Say Setup Is Disabled](#why-setup-commands-say-setup-is-disabled)
 - [Why /deathrun setup addcheckpoint Does Nothing](#why-deathrun-setup-addcheckpoint-does-nothing)
-- [Scoreboard Variables](#scoreboard-variables)
-- [Setup Flow Diagram](#setup-flow-diagram)
 
 ### Limitation of Liability Disclaimer
 
@@ -37,27 +35,10 @@ Typical flow:
 
 1. Enable setup mode in config/map data.
 2. Run setup commands.
-3. Run `/deathrun setup save` when done.
+3. Run `/dr save` when done.
 
-### Why /deathrun setup addcheckpoint Does Nothing
+### Why /dr cp add Does Nothing
 
-`addcheckpoint` reads your current WorldEdit selection for checkpoint region blocks.
+`/dr cp add` reads your current WorldEdit selection for checkpoint region blocks.
 
 If no valid selection exists, the internal location list is empty and no useful checkpoint region is saved.
-
-### Scoreboard Variables
-
-|     Variable     |               Description                | Requirements |
-| :--------------: | :--------------------------------------: | :----------: |
-|      <map>       |          Arena/map display name          |     None     |
-|      <role>      |        Current player role label         |     None     |
-| <currentPlayers> |        Current arena player count        |     None     |
-|   <maxPlayers>   |     Max player count based on spawns     |     None     |
-|     <timer>      |         Starting countdown value         |     None     |
-|      <time>      |      Remaining game time in seconds      |     None     |
-| <timeFormatted>  | Remaining game time formatted as `mm:ss` |     None     |
-|    <runners>     |           Current runner count           |     None     |
-|     <deaths>     |        Current player death count        |     None     |
-|  <deathPlayers>  |       Number of DEATH-role players       |     None     |
-
-For full version mapping, see [Release Version Compatibility](Release-Version-Compatibility).
