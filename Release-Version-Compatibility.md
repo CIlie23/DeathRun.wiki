@@ -2,7 +2,6 @@
 
 - [Release-Version Compatibility Matrix](#release-version-compatibility-matrix)
 - [Notes](#notes)
-- [Setup Flow Diagram](#setup-flow-diagram)
 
 ## Release-Version Compatibility Matrix
 
